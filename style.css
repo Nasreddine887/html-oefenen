@@ -1,0 +1,91 @@
+* {
+  font-family: sans-serif;
+  background-color: white;
+  
+}
+
+table{
+    margin-left: 20%;
+    
+}
+
+td {
+  border: 1px solid rgb(50, 50, 50);
+  color: rgb(21, 40, 162);
+  background-color: rgb(134, 99, 103);
+  font-weight: bold;
+  margin: auto;
+  padding: auto;
+  margin-left: 20%;
+  
+}
+th {
+  color: rgb(134, 99, 103);
+  margin-left: 10%;
+}
+.geel {
+  background-color: rgb(234, 209, 87);
+  color: rgb(134, 99, 103);
+  font-weight: lighter;
+  font-size: smaller;
+}
+.white {
+  color: white;
+  font-weight: lighter;
+  font-size: smaller;
+}
+.wit {
+  border: 1px solid blue;
+  width: 10%;
+  color: white;
+  background-color: blue;
+}
+
+.wit2 {
+  border: 1px solid blue;
+  width: 10%;
+  color: white;
+  background-color: blue;
+}
+.wit3 {
+  border: 1px solid blue;
+  width: 10%;
+  color: white;
+  background-color: blue;
+}
+
+.wit4 {
+  border: 1px solid blue;
+  width: 10%;
+  color: white;
+  background-color: blue;
+}
+
+.div{
+    color: white;
+    margin-left: 20%;
+}
+.wit100{
+    color: white;
+    margin-left: 20%;
+}
+
+img{
+margin-left: 20%;
+
+}
+nav{
+    margin-left: 20%;
+}
+
+
+
+@media screen (min-width: 0px) and (max-width: 700px){
+    float :right
+}
+
+@media screen (min-width:0px) and (max-width: 700px){
+    .wit,.wit2, .wit3, .wit4{
+        color: rgb(134, 99, 103);
+    }
+}
